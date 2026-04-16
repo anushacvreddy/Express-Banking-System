@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Express Banking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🏦 Express Banking System</h1>
+
+    <!-- Create Account -->
+    <div>
+        <h3>Create Account</h3>
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="number" id="balance" placeholder="Initial Balance">
+        <button onclick="handleCreate()">Create</button>
+    </div>
+
+    <!-- Deposit -->
+    <div>
+        <h3>Deposit</h3>
+        <input type="number" id="accNo" placeholder="Account Number">
+        <input type="number" id="amount" placeholder="Amount">
+        <button onclick="handleDeposit()">Deposit</button>
+    </div>
+
+    <!-- Withdraw -->
+    <div>
+        <h3>Withdraw</h3>
+        <input type="number" id="accNoW" placeholder="Account Number">
+        <input type="number" id="amountW" placeholder="Amount">
+        <button onclick="handleWithdraw()">Withdraw</button>
+    </div>
+
+    <!-- Transfer -->
+    <div>
+        <h3>Transfer</h3>
+        <input type="number" id="fromAcc" placeholder="From Account">
+        <input type="number" id="toAcc" placeholder="To Account">
+        <input type="number" id="amountT" placeholder="Amount">
+        <button onclick="handleTransfer()">Transfer</button>
+    </div>
+
+    <!-- Check Balance -->
+    <div>
+        <h3>Check Balance</h3>
+        <input type="number" id="accCheck" placeholder="Account Number">
+        <button onclick="handleCheck()">Check</button>
+    </div>
+
+    <!-- Transactions -->
+    <div>
+        <h3>Transaction History</h3>
+        <input type="number" id="accTrans" placeholder="Account Number">
+        <button onclick="handleTransactions()">Show</button>
+    </div>
+
+    <h2 id="output"></h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
